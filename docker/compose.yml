@@ -2,7 +2,7 @@ name: mymcp-fixtures
 
 services:
   echo:
-    image: mccutchen/go-httpbin:2.26.0@sha256:873b4fdb27fe7cc66fa12cb9362574e1b0bf31df7ca8a71b2502988327a0b8a4
+    image: mccutchen/go-httpbin:2.27.2@sha256:58b3151b20abdb703750518c67d64521bb5387963588c0a59d9f2e899956e1cb
     ports:
       - '127.0.0.1:18081:8080'
 
